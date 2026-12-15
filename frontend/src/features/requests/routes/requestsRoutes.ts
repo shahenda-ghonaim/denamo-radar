@@ -35,6 +35,7 @@ export const requestsRoutes = {
         closeRequest: (id: string): string => `/requests/${id}/close`,
         attachments: (id: string): string => `/requests/${id}/attachments`,
         attachment: (id: string, attachmentId: string): string => `/requests/${id}/attachments/${attachmentId}`,
+        aiRequestDraft: (): string => '/ai/request-draft',
     },
     pages: {
         list: (): string => '/',
