@@ -9,6 +9,7 @@ import useCreateRequest from '../../hooks/useCreateRequest';
 import useFetchFormContext from '../../hooks/useFetchFormContext';
 import { requestsRoutes } from '../../routes/requestsRoutes';
 
+import AiDraftPanel from './AiDraftPanel';
 import RequestForm from './RequestForm';
 import RequestSubmittedConfirmation from './RequestSubmittedConfirmation';
 
@@ -51,6 +52,7 @@ export default function NewRequestForm(): JSX.Element {
             requesterName={requesterName}
             departmentName={departmentName}
             approvingHodName={approvingHodName}
+            headerSlot={<AiDraftPanel form={form} />}
         />
     );
 }
